@@ -1,0 +1,12 @@
+# 原始 commit message 在保存时被双重 UTF-8 编码(GBK 字节被当 Latin-1 解读后再次 UTF-8 编码),
+# git log 直接看是乱码. 此处给出还原后的正确文本:
+
+chore: 配置同步 + 构建脚本优化 + 临时脚本归档 + 文档更新
+
+配置: .gitignore 新增 public/qr-codes 排除规则; .env.example/eslint/vite/tailwind 同步更新
+构建: build-api/build-sidecar/sync-tauri/generate-icons/build-portable 脚本优化
+归档: check-/debug-/fix-/inspect-/trigger_/update_ 等 15 个临时脚本移入 scripts/_archive/
+运维: reset-admin-password.mjs 保留在 scripts/ 用于生产密码重置
+文档: competitor/add-competitor / content/generate-note / settings/profile 同步更新
+依赖: package-lock.json 锁定版本
+测试: test_server.ts 辅助测试脚本修正
