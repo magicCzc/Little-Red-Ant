@@ -1,0 +1,19 @@
+# 原始 commit message 在保存时被双重 UTF-8 编码(GBK 字节被当 Latin-1 解读后再次 UTF-8 编码),
+# git log 直接看是乱码. 此处给出还原后的正确文本:
+
+feat(frontend): 前端组件重构 + 共享类型 + 统一数据 Hooks
+
+新增: BackendBootGate / analytics / UI 组件库 (Button/Input/Badge/Card)
+useListData 统一列表数据 Hook 收敛分页/筛选
+useAnalytics / useCompetitors 抽取数据逻辑
+shared schemas 前端类型复用 (@shared/*)
+lib/cn sseToken tauri 工具函数
+Profile 页面
+
+删除: DesktopLayout / Empty / Sidebar / Skeleton 废弃组件
+
+优化: 所有页面和组件对齐 shared Schema, 移除重复样板代码
+
+补全: .gitattributes .nvmrc public/favicon.svg 根目录配置
+
+修复: frontend 单测与 vitest 配置同步升级
